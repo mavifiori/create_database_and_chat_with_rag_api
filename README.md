@@ -44,7 +44,7 @@ As principais dependências do projeto estão divididas por suas respectivas res
 *   `python-dotenv`: Biblioteca utilizada para carregar credenciais confidenciais (como a `OPENAI_API_KEY`) a partir de um arquivo `.env` isolado, garantindo a segurança do código.
 
 ---
-
+g
 ## 🔧 Como Configurar e Rodar o Projeto
 
 ### 1. Pré-requisitos
@@ -61,3 +61,18 @@ python -m venv .venv
 
 # Ative o ambiente virtual (Windows PowerShell)
 .venv\Scripts\Activate.ps1
+```
+### 3. Instalar as Dependências
+```bash
+pip install streamlit langchain langchain-core langchain-openai langchain-text-splitters langchain-community langchain-chroma python-dotenv
+```
+### 4. Configurar as Variáveis de Ambiente
+Crie um arquivo chamado .env na raiz do projeto
+```bash
+OPENAI_API_KEY=sk-proj-suachaveaqui...
+```
+### 5. Executar a Aplicação
+Crie uma pasta chamada data/, coloque seus arquivos .pdf dentro dela e execute o comando:
+```bash
+streamlit run app.py
+```
