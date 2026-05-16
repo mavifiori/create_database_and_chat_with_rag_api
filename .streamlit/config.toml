@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#00A3FF"         # Um azul brilhante para os botões de ação
+backgroundColor = "#043391"      # Fundo grafite escuro, bem confortável para os olhos
+secondaryBackgroundColor = "#1A1D24" # Fundo das caixas de texto e menu lateral
+textColor = "#E2E8F0"            # Texto claro (quase branco) para dar excelente leitura
+font = "sans serif"
